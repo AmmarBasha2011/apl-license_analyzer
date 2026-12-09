@@ -1,20 +1,20 @@
 {
-  "name": "license_analyzer",
-  "package": "license-analyzer",
-  "version": "1.0.0",
-  "title": "مكتبة license_analyzer — مكتبة license_analyzer للغة APL للغة APL",
-  "description": "مكتبة license_analyzer للغة APL. كلمات عربية للغة APL تلف حزمة license_analyzer.",
-  "entry": "license_analyzer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "license-analyzer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "license_analyzer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-license_analyzer"
+ "name": "license_analyzer",
+ "package": "license-analyzer",
+ "version": "1.0.0",
+ "title": "مكتبة license_analyzer للغة APL",
+ "description": "مكتبة license_analyzer للغة APL. كلمات عربية للغة APL تلف حزمة license_analyzer.",
+ "entry": "license_analyzer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "license-analyzer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "license_analyzer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-license_analyzer"
 }

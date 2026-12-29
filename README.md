@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة license_analyzer للغة APL
 
 مكتبة license_analyzer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `license_analyzer`.
